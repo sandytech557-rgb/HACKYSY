@@ -11,7 +11,8 @@
 **HACKYSY** is a full-stack hackathon discovery platform built for B.Tech students in Computer Science Engineering (CSE), Information Technology (IT), AI & Machine Learning, Data Science, and Cybersecurity.
 
 - **Live Deployment:** [https://prat1-seven.vercel.app](https://prat1-seven.vercel.app)
-- **Repository:** [https://github.com/sandytech557-rgb/demo](https://github.com/sandytech557-rgb/demo)
+- **Repository:** [https://github.com/sandytech557-rgb/demo](https://github.com/sandytech557-rgb/HACKYSY
+)
 
 ---
 
